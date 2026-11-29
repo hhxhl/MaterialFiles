@@ -34,6 +34,7 @@
                 android:importantForAccessibility="no"
                 android:scaleType="fitCenter"
                 android:adjustViewBounds="true"
+                android:tint="@color/dino_widget_foreground"
                 android:src="@drawable/dino_widget_content" />
 
             <TextView
