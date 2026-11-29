@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dino_widget_title" translatable="false">Vanadium Dino</string>
+    <string name="dino_widget_description">Open the Vanadium dinosaur game</string>
+    <string name="dino_widget_settings">Dino settings</string>
+    <string name="dino_widget_opacity_label">Background opacity</string>
+    <string name="dino_widget_opacity">Background opacity: %1$s</string>
+    <string name="dino_widget_save">Save</string>
+</resources>

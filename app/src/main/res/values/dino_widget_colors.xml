@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dino_widget_surface">#FAF8F5</color>
+    <color name="dino_widget_foreground">#49454F</color>
+    <color name="dino_widget_text">#1D1B20</color>
+</resources>

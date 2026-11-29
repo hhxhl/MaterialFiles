@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dino_widget_surface">@android:color/system_neutral1_10</color>
+    <color name="dino_widget_foreground">@android:color/system_neutral2_700</color>
+    <color name="dino_widget_text">@android:color/system_neutral1_900</color>
+</resources>
