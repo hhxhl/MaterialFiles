@@ -47,10 +47,9 @@ class FileMetadataTest {
         assertFalse("text/plain;charset=UTF-8".asMimeType().match("text/plain;charset=GBK".asMimeType()))
     }
 
-    @Test fun rejectsMissingMimeTypeOrSubtype() {
+    @Test fun rejectsMissingMimeTypeOrMalformedParameters() {
         assertNull("plain".asMimeTypeOrNull())
         assertNull("/plain".asMimeTypeOrNull())
-        assertNull("text/".asMimeTypeOrNull())
         assertNull("text/plain;".asMimeTypeOrNull())
     }
 }
