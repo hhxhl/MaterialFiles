@@ -55,29 +55,6 @@
         android:usesCleartextTraffic="true"
         tools:ignore="GoogleAppIndexingWarning,UnusedAttribute">
 
-        <receiver
-            android:name="me.zhanghai.android.files.widget.dino.DinoWidgetProvider"
-            android:exported="false"
-            android:label="@string/dino_widget_title">
-            <intent-filter>
-                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="android.intent.action.LOCALE_CHANGED" />
-            </intent-filter>
-            <meta-data
-                android:name="android.appwidget.provider"
-                android:resource="@xml/dino_widget_info" />
-        </receiver>
-
-        <activity
-            android:name="me.zhanghai.android.files.widget.dino.DinoWidgetConfigureActivity"
-            android:exported="true"
-            android:excludeFromRecents="true"
-            android:label="@string/dino_widget_settings">
-            <intent-filter>
-                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
-            </intent-filter>
-        </activity>
-
         <activity
             android:name="me.zhanghai.android.files.filelist.FileListActivity"
             android:exported="true"
